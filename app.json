@@ -1,0 +1,101 @@
+{
+  "expo": {
+    "name": "Taxi_go",
+    "slug": "Taxi_go",
+    "scheme": "taxigo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/taxi_icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/taxi_icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,  
+      "predictiveBackGestureEnabled": false,
+      "package": "com.salman8270.frontend_uper",
+      "googleServicesFile": "./android/app/google-services.json",
+      // "useNextNotificationsApi": true,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBBqm9DLtgMuqSwwrF17viCCCkGXzPxg5k"
+        }
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "geo"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        },
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "https",
+              "host": "maps.google.com"
+            },
+            {
+              "scheme": "https",
+              "host": "www.google.com",
+              "pathPrefix": "/maps"
+            },
+            {
+              "scheme": "https",
+              "host": "goo.gl",
+              "pathPrefix": "/maps"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        },
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "taxigo"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Taxi_go to use your location for ride tracking.",
+          "locationAlwaysPermission": "Allow Taxi_go to use your location in the background.",
+          "locationWhenInUsePermission": "Allow Taxi_go to use your location while using the app."
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6b1814e6-4811-4bdc-b7fd-f50c3d5b62ec"
+      },
+      "GOOGLE_MAPS_API_KEY": "AIzaSyDEZKKFndedVhKXFyoczw6IdOyEqeN97Kg"
+    }
+  }
+}

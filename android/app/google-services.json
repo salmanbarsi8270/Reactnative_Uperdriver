@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "708934276218",
+    "firebase_url": "https://uber-clone-7aace-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "uber-clone-7aace",
+    "storage_bucket": "uber-clone-7aace.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708934276218:android:df14b76f858d5d03c897c3",
+        "android_client_info": {
+          "package_name": "com.saifullah1283.Uber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZzdQg_sMgpTk-c9C0PEbJX682c8wZciY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708934276218:android:49194f917d206e9ec897c3",
+        "android_client_info": {
+          "package_name": "com.salman8270.frontend_uper"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZzdQg_sMgpTk-c9C0PEbJX682c8wZciY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
